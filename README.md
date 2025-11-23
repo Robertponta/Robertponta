@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi there, my name is Robert 👋
 
-<!--
-**Robertponta/Robertponta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Currently studying Computer Science
 
-Here are some ideas to get you started:
+🔧 Working on projects involving Python, Lua, JavaScript, and C
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎮 Building small systems and simulations in Roblox Studio
+
+📚 Interested in algorithms, software architecture, AI, and game mechanics
+
+🚀 Always open to learning new tools and contributing to open-source
+
+“Code simply. Solve clearly.”
+
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Robertponta&show_icons=true&theme=dark)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Robertponta&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
